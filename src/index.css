@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-dark: #0f0f12;
+  --bg-card: #18181d;
+  --accent-ai: #22c55e;
+  --accent-not-ai: #f59e0b;
+  --accent-correct: #10b981;
+  --accent-wrong: #ef4444;
+  --text-muted: #94a3b8;
+}
+
+body {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: var(--bg-dark);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

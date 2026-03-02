@@ -1,0 +1,62 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "title": "School Admissions",
+      "description": "An AI system is making decisions about which students get into a school program by using AI to review student applications.",
+      "keyConsiderations": [
+        {
+          "section": "Data inputs",
+          "items": ["Grades", "Test scores", "Extracurricular activities"]
+        },
+        {
+          "section": "Demographics",
+          "items": ["Historical data bias", "Demographic bias", "Geographic bias"]
+        },
+        {
+          "section": "Human oversight",
+          "items": ["Review processes", "Appeal mechanisms", "Regular audits"]
+        }
+      ],
+      "scoutLawConnections": [
+        "Trustworthy: Ensuring transparent processes",
+        "Kind: Considering individual circumstances"
+      ],
+      "discussionQuestions": [
+        "How can we ensure the system is fair?",
+        "What role should humans play?",
+        "How does this relate to Scout values?"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "AI Healthcare Assistant",
+      "description": "A hospital is implementing an AI system to prioritize emergency room patients using vital signs and symptoms to recommend treatment order.",
+      "keyConsiderations": [
+        {
+          "section": "Data inputs",
+          "items": ["Patient vital signs", "Reported symptoms", "Medical history", "Age and risk factors"]
+        },
+        {
+          "section": "Potential issues",
+          "items": ["Life-or-death decisions", "System errors or biases", "Override procedures", "Responsibility allocation"]
+        },
+        {
+          "section": "Stakeholder impact",
+          "items": ["Patients", "Medical staff", "Hospital administration", "Emergency responders"]
+        }
+      ],
+      "scoutLawConnections": [
+        "Helpful: Ensuring proper care for all",
+        "Courteous: Respecting patient needs",
+        "Kind: Considering individual circumstances",
+        "Brave: Making difficult decisions"
+      ],
+      "discussionQuestions": [
+        "Who is responsible if the system makes a mistake?",
+        "How should human judgment be incorporated?",
+        "What backup systems should be in place?"
+      ]
+    }
+  ]
+}
