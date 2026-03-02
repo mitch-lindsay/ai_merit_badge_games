@@ -3,8 +3,10 @@ export default function GameSelectScreen({ onSelectGame }) {
     <div className="min-h-screen flex flex-col items-center justify-center p-6 font-display">
       <div className="max-w-2xl w-full text-center space-y-10">
         <div className="space-y-2">
-          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-emerald-400 via-cyan-400 to-amber-400 bg-clip-text text-transparent">
-            AI Merit Badge Games
+          <h1 className="text-4xl md:text-5xl font-bold">
+            <span className="bg-gradient-to-r from-emerald-400 via-cyan-400 to-amber-400 bg-[length:105%_115%] bg-[origin:padding-box] bg-clip-text text-transparent inline-block px-[0.08em] pb-[0.25em]">
+              AI Merit Badge Games
+            </span>
           </h1>
           <p className="text-slate-400 text-lg">
             Choose a game to play
