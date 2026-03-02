@@ -47,6 +47,14 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 | `npm run build` | Build for production |
 | `npm run preview` | Preview production build |
 
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
+
+## Acknowledgments
+
+This project was developed with the assistance of an AI coding agent.
+
 ## License
 
 This software is released under the [MIT License](LICENSE). The scenario content in `notes/`, `src/data/scenarios.js`, and `src/data/whatWouldYouDo.json` is copyrighted by Scouting America and is not covered by this license.
